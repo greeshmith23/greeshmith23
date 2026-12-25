@@ -126,4 +126,50 @@ A multi-factor authentication system that protects files and folders with barcod
 <sub>Every line is a language I write; every stop is one of my projects.</sub>
 
 <a href="https://github.com/greeshmith23/APPLIED-CRYPTOGRAPHY"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=greeshmith23&i=2&r=APPLIED-CRYPTOGRAPHY&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=greeshmith23&i=2&r=APPLIED-CRYPTOGRAPHY&mode=dark&v=2026-11-11" width="49%" alt="APPLIED-CRYPTOGRAPHY: a laboratory for cipher detection, attack analysis and security evaluation" /></picture></a> <a href="https://github.com/greeshmith23/MACHINE-LEARNING-LAB-2"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=greeshmith23&i=3&r=MACHINE-LEARNING-LAB-2&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=greeshmith23&i=3&r=MACHINE-LEARNING-LAB-2&mode=dark&v=2026-11-11" width="49%" alt="MACHINE-LEARNING-LAB-2" /></picture></a>
-<a href="https://github.com/greeshmith23/BLENDER"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=greeshmith23&i=1&r=BLENDER&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=greeshmith23&i=1&r=BLENDER&mode=dark&v=2026-11-11" width="49%" alt="BLENDER: a human and an object modelled in Blender" /></picture></a> <a href="https://github.com/greeshmith23/DaVinci-Resolve-"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=greeshmith23&i=0&r=DaVinci-Resolve-&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=greeshmith23&i=0&r=DaVinci-Resolve-&mode=dark&v=2026-11-11" width="49%" alt="DaVinci-Resolve-: a video project covering cutting, transitions, colour grading and audio"
+<a href="https://github.com/greeshmith23/BLENDER"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=greeshmith23&i=1&r=BLENDER&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=greeshmith23&i=1&r=BLENDER&mode=dark&v=2026-11-11" width="49%" alt="BLENDER: a human and an object modelled in Blender" /></picture></a> <a href="https://github.com/greeshmith23/DaVinci-Resolve-"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=greeshmith23&i=0&r=DaVinci-Resolve-&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=greeshmith23&i=0&r=DaVinci-Resolve-&mode=dark&v=2026-11-11" width="49%" alt="DaVinci-Resolve-: a video editing project" /></picture></a>
+
+---
+
+## 📊 GitHub Stats & Activity
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=greeshmith23&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=greeshmith23&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
+
+<div align="center">
+
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=greeshmith23&theme=tokyonight" alt="GitHub stats" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=greeshmith23&theme=tokyonight" alt="Top languages by repo" />
+
+</div>
+
+---
+
+## 📜 Certifications
+
+| Certification | Date |
+| :--- | :--- |
+| 🔒 Google Cloud Cybersecurity Certificate | May 2026 |
+| 👁️ Computer Vision Onramp, MATLAB Academy | Feb 2026 |
+| ☁️ AWS Academy Graduate, Cloud Foundations | Aug 2025 |
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+I'm open to internships, collaborations and good conversations about AI. Say hello!
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/greeshmith-reddy-41b022289/)
+[![Email](https://img.shields.io/badge/Email-Write%20to%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:greeshmith19@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/greeshmith23)
+
+⭐ **Thanks for stopping by!**
+
+<sub>Metro graphics made with <a href="https://www.gitskins.com/github-profile-readme-generator">GitSkins</a></sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C7A7B&height=100&section=footer" width="100%" alt="" />
+
+</div>
