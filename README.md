@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C7A7B&height=200&section=header&text=Greeshmith%20Reddy&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineering%20Student%20%7C%20Software%20%26%20Data&descSize=18&descAlignY=58" width="100%" alt="Greeshmith Reddy: AI Engineering Student, Software and Data" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C7A7B&height=200&section=header&text=Greeshmith%20Reddy&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Building%20beyond%20the%20basics&descSize=18&descAlignY=58" width="100%" alt="Greeshmith Reddy: Building beyond the basics" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38B2AC&center=true&vCenter=true&width=650&lines=Building+AI-powered+applications;Machine+Learning+%7C+Computer+Vision+%7C+RAG;Open+to+SDE+and+Data+Engineering+internships" alt="Building AI-powered applications. Open to SDE and Data Engineering internships." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38B2AC&center=true&vCenter=true&width=650&lines=From+intelligent+AI+systems;to+scalable+cloud+infrastructure;Python+%7C+ML+%7C+RAG+%7C+Kubernetes;Open+to+SDE+and+Data+Engineering+internships" alt="From intelligent AI systems to scalable cloud infrastructure. Open to SDE and Data Engineering internships." />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/greeshmith-reddy-41b022289/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:greeshmith19@gmail.com)
-[![GitHub followers](https://img.shields.io/github/followers/Greeshmith-23?style=for-the-badge&logo=github&label=Followers&color=181717)](https://github.com/Greeshmith-23)
+[![GitHub followers](https://img.shields.io/github/followers/greeshmith23?style=for-the-badge&logo=github&label=Followers&color=181717)](https://github.com/greeshmith23)
 
 </div>
 
@@ -20,7 +20,53 @@ I'm a **B.Tech Artificial Intelligence Engineering student** at **Amrita Vishwa 
 - 💼 **Looking for:** an **SDE or Data Engineering internship**
 - 🧠 **Foundations:** data structures and algorithms, OOP, software engineering, cybersecurity
 - 🗣️ **Languages:** English, Telugu, Hindi
-- 📫 **Reach me:** [greeshmith19@gmail.com](mailto:greeshmith19@gmail.com)
+
+---
+
+## 🚀 Featured Projects
+
+### 🌱 Carbon-Aware Predictive Container Orchestration
+
+A Kubernetes framework that forecasts workload demand and schedules containers in low-carbon regions while respecting resource and SLA constraints.
+
+- Trained and compared **LSTM, GRU, CNN-LSTM, XGBoost and LightGBM** on the Alibaba Cluster Trace 2017 dataset
+- Used live carbon intensity data from the **ElectricityMap API** to drive scheduling
+- Automated deployment, scaling, migration, retraining and monitoring
+- 📉 Achieved a reported **22–25% reduction in CO₂ emissions**
+
+**Stack:** `Python` `Kubernetes` `LSTM / GRU` `XGBoost` `LightGBM` `MinIO` `Prometheus` `Grafana`
+
+<!-- Add the repo name, then move this line outside the comment
+[![Code](https://img.shields.io/badge/View%20Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/greeshmith23/YOUR-REPO-1)
+-->
+
+### 🤖 Intelligent Document Assistant (LLM + RAG)
+
+A question-answering app that lets users chat with their uploaded documents and get answers grounded in the source text.
+
+- Built a **Retrieval-Augmented Generation** pipeline with OpenAI and Llama models
+- Optimized semantic retrieval with vector embeddings and **FAISS** similarity search
+- Delivered through a **FastAPI** backend and a **React** frontend
+
+**Stack:** `Python` `LangChain` `FAISS` `OpenAI / Llama` `FastAPI` `React`
+
+<!-- Add the repo name, then move this line outside the comment
+[![Code](https://img.shields.io/badge/View%20Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/greeshmith23/YOUR-REPO-2)
+-->
+
+### 🔐 Two-Level File & Folder Security System
+
+A multi-factor authentication system that protects files and folders with barcode verification, face recognition and message alerts.
+
+- Real-time facial authentication with **OpenCV** and **FaceNet/dlib**
+- **AES encryption** for protected files and folders
+- **Mesa** multi-agent simulation to test reliability across security scenarios
+
+**Stack:** `Python` `OpenCV` `FaceNet / dlib` `AES` `Mesa`
+
+<!-- Add the repo name, then move this line outside the comment
+[![Code](https://img.shields.io/badge/View%20Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/greeshmith23/YOUR-REPO-3)
+-->
 
 ---
 
@@ -70,88 +116,14 @@ I'm a **B.Tech Artificial Intelligence Engineering student** at **Amrita Vishwa 
 
 ---
 
-## 🚀 Featured Projects
+## 🚇 Explore My Repositories
 
-### 🌱 Carbon-Aware Predictive Container Orchestration
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=greeshmith23&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=greeshmith23&mode=dark&v=2026-11-11" width="100%" alt="Greeshmith's repositories as a metro map, one line per language" />
+</picture>
 
-A Kubernetes framework that forecasts workload demand and schedules containers in low-carbon regions while respecting resource and SLA constraints.
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-- Trained and compared **LSTM, GRU, CNN-LSTM, XGBoost and LightGBM** on the Alibaba Cluster Trace 2017 dataset
-- Used live carbon intensity data from the **ElectricityMap API** to drive scheduling
-- Automated deployment, scaling, migration, retraining and monitoring
-- 📉 Achieved a reported **22–25% reduction in CO₂ emissions**
-
-**Stack:** `Python` `Kubernetes` `LSTM / GRU` `XGBoost` `LightGBM` `MinIO` `Prometheus` `Grafana`
-
-[![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Greeshmith-23/YOUR-REPO-1) [![Demo](https://img.shields.io/badge/Live%20Demo-2C7A7B?style=flat-square)](https://your-demo-link-1.com)
-
-### 🤖 Intelligent Document Assistant (LLM + RAG)
-
-A question-answering app that lets users chat with their uploaded documents and get answers grounded in the source text.
-
-- Built a **Retrieval-Augmented Generation** pipeline with OpenAI and Llama models
-- Optimized semantic retrieval with vector embeddings and **FAISS** similarity search
-- Delivered through a **FastAPI** backend and a **React** frontend
-
-**Stack:** `Python` `LangChain` `FAISS` `OpenAI / Llama` `FastAPI` `React`
-
-[![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Greeshmith-23/YOUR-REPO-2) [![Demo](https://img.shields.io/badge/Live%20Demo-2C7A7B?style=flat-square)](https://your-demo-link-2.com)
-
-### 🔐 Two-Level File & Folder Security System
-
-A multi-factor authentication system that protects files and folders with barcode verification, face recognition and message alerts.
-
-- Real-time facial authentication with **OpenCV** and **FaceNet/dlib**
-- **AES encryption** for protected files and folders
-- **Mesa** multi-agent simulation to test reliability across security scenarios
-
-**Stack:** `Python` `OpenCV` `FaceNet / dlib` `AES` `Mesa`
-
-[![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Greeshmith-23/YOUR-REPO-3) [![Demo](https://img.shields.io/badge/Live%20Demo-2C7A7B?style=flat-square)](https://your-demo-link-3.com)
-
----
-
-## 📜 Certifications
-
-| Certification | Date |
-| :--- | :--- |
-| 🔒 Google Cloud Cybersecurity Certificate | May 2026 |
-| 👁️ Computer Vision Onramp, MATLAB Academy | Feb 2026 |
-| ☁️ AWS Academy Graduate, Cloud Foundations | Aug 2025 |
-
----
-
-## 📊 GitHub Stats & Activity
-
-<div align="center">
-
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Greeshmith-23&theme=tokyonight" alt="GitHub stats" />
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Greeshmith-23&theme=tokyonight" alt="Top languages by repo" />
-
-<img src="https://streak-stats.demolab.com?user=Greeshmith-23&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Greeshmith-23&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
-
-</div>
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-I'm open to internships, collaborations and good conversations about AI. Say hello!
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/greeshmith-reddy-41b022289/)
-[![Email](https://img.shields.io/badge/Email-Write%20to%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:greeshmith19@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Greeshmith-23)
-
-<!-- Portfolio: replace the URL, then move this line outside the comment
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2C7A7B?style=for-the-badge)](https://your-portfolio.com)
--->
-
-⭐ **Thanks for stopping by!**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C7A7B&height=100&section=footer" width="100%" alt="" />
-
-</div>
+<a href="https://github.com/greeshmith23/APPLIED-CRYPTOGRAPHY"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=greeshmith23&i=2&r=APPLIED-CRYPTOGRAPHY&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=greeshmith23&i=2&r=APPLIED-CRYPTOGRAPHY&mode=dark&v=2026-11-11" width="49%" alt="APPLIED-CRYPTOGRAPHY: a laboratory for cipher detection, attack analysis and security evaluation" /></picture></a> <a href="https://github.com/greeshmith23/MACHINE-LEARNING-LAB-2"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=greeshmith23&i=3&r=MACHINE-LEARNING-LAB-2&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=greeshmith23&i=3&r=MACHINE-LEARNING-LAB-2&mode=dark&v=2026-11-11" width="49%" alt="MACHINE-LEARNING-LAB-2" /></picture></a>
+<a href="https://github.com/greeshmith23/BLENDER"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=greeshmith23&i=1&r=BLENDER&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=greeshmith23&i=1&r=BLENDER&mode=dark&v=2026-11-11" width="49%" alt="BLENDER: a human and an object modelled in Blender" /></picture></a> <a href="https://github.com/greeshmith23/DaVinci-Resolve-"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=greeshmith23&i=0&r=DaVinci-Resolve-&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=greeshmith23&i=0&r=DaVinci-Resolve-&mode=dark&v=2026-11-11" width="49%" alt="DaVinci-Resolve-: a video project covering cutting, transitions, colour grading and audio"
